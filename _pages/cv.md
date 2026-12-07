@@ -31,8 +31,7 @@ Currently studying Mechanical Engineering and Computer Science at Cornell Univer
 ## Projects
 - **Ithaca Gorge Truss Design**:  
   *Designed a truss layout for a pedestrian bridge*  
-  <!-- - What you did  
-  - What came of it  -->
+  
 
 ---
 
