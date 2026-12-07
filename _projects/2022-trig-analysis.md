@@ -1,13 +1,11 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Truss Bridge Design Proposal
+description: Proposed pedestrian bridge design for Cornell gorge.
 technologies:
-  - MATLAB
-  - Python
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+image: /assets/images/ENGRD_2020_Profile_Pic.jpg
+imagealt: Triangle to represent the truss design of the bridge.
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
