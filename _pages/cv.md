@@ -11,47 +11,46 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Currently studying Mechanical Engineering and Computer Science at Cornell University. Looking for opportunities in autonomous systems, mechanical design, and robotics.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
+  *Bachelor of Science in Mechanical Engineering, Minor In Computer Science*  
   Graduation: Month, Year
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** Git, Visual Studio Code, linux/Ubuntu
+- **Programming:** Java, Python, ROS 2, OpenCV, NumPy, MatplotLib
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Ithaca Gorge Truss Design**:  
+  *Designed a truss layout for a pedestrian bridge*  
+  <!-- - What you did  
+  - What came of it  -->
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **MIT Beaver Works Summer Institute, Autonomous Systems Studnet Engineer**  
+  July, 2025 to August, 2025  
+  - Selected amoung 30/600 applicants  
+  - Developed an autonomous navigation pipeline in teams of 4 to enable a 1:14 scale robot car to complete a dynamic obstacle course
 
 ---
 
 ## Achievements & Certifications
-- Certification, issuing organization, year  
+- Lifeguarding, CPR/AED, First Aid, American Red Cross, Valid through Dec. 2028 
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Member of Cornell FSAE Racing  
 
 ---
 
