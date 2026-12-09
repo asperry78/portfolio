@@ -9,6 +9,7 @@
 # Site Settings
 title                    : Andrew Sperry
 name                     : Andrew Sperry
+baseurl                  : /portfolio
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : "Mechanical engineering student at Cornell who likes working on robotics, cars, and code. "
