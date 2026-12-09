@@ -1,10 +1,11 @@
 ---
 layout: project
-title: Truss Bridge Design Proposal
+title: Ithaca Gorge Truss Design
 description: Proposed pedestrian bridge design for Cornell gorge.
+permalink: /projects/ithaca-gorge-truss-design/
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/ENGRD_2020_Profile_Pic.jpg
+image: /assets/images/ENGRD_2020_Portfolio_Pic.jpg
 imagealt: Triangle to represent the truss design of the bridge.
 ---
 
